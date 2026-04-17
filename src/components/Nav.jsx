@@ -10,6 +10,9 @@ const Nav = () =>{
             <Link to="/dragon" className="hover:underline">
                 DragonBall
             </Link>
+            <Link to="/rickandmorty" className="hover:underline">
+                Rick and Morty
+            </Link>
             </div>
         </nav>
     )
